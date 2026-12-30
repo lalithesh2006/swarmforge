@@ -1,0 +1,21 @@
+[simulation]
+name = "Demo 01 — The Perfect Formation"
+agents = 100
+ticks = 260
+seed = 42
+fixed_timestep_ms = 20
+scenario = "formation"
+
+[world]
+width = 1000.0
+height = 1000.0
+exploration_cell_size = 40.0
+dimensions = 2
+
+[behaviour]
+separation = true
+alignment = true
+cohesion = true
+obstacle_avoidance = true
+formation_control = true
+formation_shape = "circle"

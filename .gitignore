@@ -1,0 +1,7 @@
+/target
+*.swarm
+*.html
+.DS_Store
+Thumbs.db
+*.swp
+.env

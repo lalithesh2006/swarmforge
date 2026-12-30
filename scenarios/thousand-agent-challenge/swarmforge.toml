@@ -1,0 +1,26 @@
+[simulation]
+name = "Demo 05 — The 1,000-Agent Challenge"
+agents = 1000
+ticks = 240
+seed = 42
+fixed_timestep_ms = 20
+scenario = "1000-agent-challenge"
+
+[world]
+width = 2000.0
+height = 2000.0
+exploration_cell_size = 50.0
+dimensions = 2
+
+[behaviour]
+separation = true
+alignment = true
+cohesion = true
+obstacle_avoidance = true
+formation_control = true
+formation_shape = "spiral"
+
+[failures]
+enabled = true
+scheduled_failure_tick = 100
+scheduled_failure_count = 150
